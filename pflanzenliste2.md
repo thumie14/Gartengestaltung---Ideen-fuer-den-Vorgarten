@@ -1,0 +1,13 @@
+ - Clematis violett (Emilia Plater), 2 Stück
+ - Nelkenwurz rot (Red Wings), 9 Stück
+ - Flammenblume weiß (David), 3 Stück
+ - Sumpf-Iris (Wasserpflanze), 3 Stück
+ - Zwerg-Seerose (Wasserpflanze, Walter Pagels), 1 Stück
+ - Pfirsichblättrige Glockenblume violett (Grandiflora Coerulea), 5 Stück
+ - Kaukasus-Storchschnabel violett (Philippe Vapelle), 10 Stück
+ - Akelei weiß, 9 Stück
+ - Kaukasusvergissmeinnicht violett (Jack Frost), 16 Stück
+ - Tagilie gelb (Corky), 3 Stück
+ - Fingerhut weiß (Snow Thimble), 11 Stück
+ - September - Silberkerze weiß, 1 Stück
+ Riesensegge (Ziergras), 4 Stück
