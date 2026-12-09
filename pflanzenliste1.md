@@ -1,0 +1,12 @@
+ - Kletterrose weiß (City of York), 2 Stück
+ - Kletterrose gelb (Sunny Siluetta), 1 Stück
+ - Schwarzäugige Susanne gelb (Alba), Saatgut
+ - Zierlicher Frauenmantel weiß, 27 Stück
+ - Katzenminze weiß (Snowflake), 22 Stück
+ - Mädchenauge gelb (Moonbeam), 11 Stück
+ - Sonnenhut gelb (Virgin), 16 Stück
+ - Sommer - Phlox weiß, 7 Stück
+ - Großblumige Taglilie gelb (Spider Miracle), 6 Stück
+ - Weißes Schmuckkörbchen, Saatgut
+ - Gefüllter Rittersporn weiß (Green Twist), 7 Stück
+ 
